@@ -1,5 +1,7 @@
 # AIwatermarkRemove — 本地 AI 去水印（Windows 桌面版）
 
+**English: [README.en.md](README.en.md)**
+
 把 AI 生成图片上的可见水印（Gemini 星标、豆包/百度/通义等文字水印）擦掉，**全程在你自己的电脑上完成**，
 不联网、不上传、不需要 Python 环境。
 
