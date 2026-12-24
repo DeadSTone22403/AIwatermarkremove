@@ -13,3 +13,6 @@ models/golden/
 
 # 本地临时
 *.log
+
+# 内部开发日志，不公开
+PROGRESS.md
