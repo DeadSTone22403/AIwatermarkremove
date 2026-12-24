@@ -1,0 +1,44 @@
+<Application x:Class="AIwatermarkRemove.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <SolidColorBrush x:Key="Bg" Color="#111418"/>
+    <SolidColorBrush x:Key="PanelBg" Color="#181C22"/>
+    <SolidColorBrush x:Key="PanelAlt" Color="#15191E"/>
+    <SolidColorBrush x:Key="LineBrush" Color="#22272E"/>
+    <SolidColorBrush x:Key="Fg" Color="#E6E6E6"/>
+    <SolidColorBrush x:Key="Muted" Color="#8B93A1"/>
+    <SolidColorBrush x:Key="PreviewBg" Color="#0C0F13"/>
+    <SolidColorBrush x:Key="BtnBg" Color="#242A32"/>
+    <SolidColorBrush x:Key="BtnBorder" Color="#333B45"/>
+    <SolidColorBrush x:Key="BtnHover" Color="#2E3641"/>
+    <SolidColorBrush x:Key="DisabledFg" Color="#5A6270"/>
+    <SolidColorBrush x:Key="Accent" Color="#4CAF50"/>
+
+    <Style TargetType="Button">
+      <Setter Property="Background" Value="{DynamicResource BtnBg}"/>
+      <Setter Property="Foreground" Value="{DynamicResource Fg}"/>
+      <Setter Property="BorderBrush" Value="{DynamicResource BtnBorder}"/>
+      <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                    BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6" Padding="{TemplateBinding Padding}">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="{DynamicResource BtnHover}"/>
+              </Trigger>
+              <Trigger Property="IsEnabled" Value="False">
+                <Setter Property="Foreground" Value="{DynamicResource DisabledFg}"/>
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+  </Application.Resources>
+</Application>

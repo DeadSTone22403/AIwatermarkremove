@@ -1,0 +1,15 @@
+# build output
+bin/
+obj/
+release/
+dist/
+*.user
+.vs/
+
+# 模型权重不进仓库（随 Release 附件分发）
+models/*.onnx
+models/assets/*.bin
+models/golden/
+
+# 本地临时
+*.log
